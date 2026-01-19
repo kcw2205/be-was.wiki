@@ -1,2 +1,2 @@
-- abcd
+- [abcd](https://github.com/kcw2205/be-was/wiki/%E3%85%81%E3%84%B4%E3%84%B9)
 - bcde
